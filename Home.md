@@ -1,1 +1,37 @@
-Welcome to the mednaffe FAQ!
+### Welcome to the mednaffe FAQ (Incomplete/WIP)
+
+***
+
+* **How to setup screenshots in games list?**
+
+    _Edit->Manage Folders->Setup_
+
+    Here you can set the paths to screenshots directories.
+
+    Images must be png files and they must have the same name as the game selected.
+
+* **Sega Saturn doesn't work and/or is disabled**
+
+    Most likely you are using 32-bit version of mednafen emulator.
+
+    From [documentation](https://mednafen.github.io/documentation/ss.html):
+
+       By default and for the official releases for Windows, Saturn emulation is only compiled in for builds for some 64-bit architectures.
+
+* **Some folders are inaccessible with Flatpak version**
+
+    Applications that are run with Flatpak have [limited access to the host environment](https://docs.flatpak.org/en/latest/sandbox-permissions.html).
+
+    By default, Mednaffe as Flatpak [only allows access to the user’s home directory](https://github.com/flathub/com.github.AmatCoder.mednaffe/blob/master/com.github.AmatCoder.mednaffe.json#L16).
+
+    But users can override this with `--filesystem=FILESYSTEM` option. Examples:
+
+      flatpak --filesystem=host run com.github.AmatCoder.mednaffe
+
+    or if you only want access to _/run/media_:
+
+      flatpak --filesystem=/run/media run com.github.AmatCoder.mednaffe
+
+    or even better, read-only:
+
+      flatpak --filesystem=/run/media:ro run com.github.AmatCoder.mednaffe
