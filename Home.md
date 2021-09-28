@@ -1,6 +1,6 @@
 ### Welcome to the mednaffe FAQ (Incomplete/WIP)
 
-***
+<br/>
 
 * **How to setup screenshots in games list?**
 
@@ -10,6 +10,8 @@
 
     Images must be png files and they must have the same name as the game selected.
 
+<br/>
+
 * **Sega Saturn doesn't work and/or is disabled**
 
     Most likely you are using 32-bit version of mednafen emulator.
@@ -17,6 +19,8 @@
     From [documentation](https://mednafen.github.io/documentation/ss.html):
 
        By default and for the official releases for Windows, Saturn emulation is only compiled in for builds for some 64-bit architectures.
+
+<br/>
 
 * **Some folders are inaccessible with Flatpak version**
 
