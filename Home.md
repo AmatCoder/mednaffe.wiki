@@ -1,1 +1,1 @@
-Welcome to the mednaffe wiki!
+Welcome to the mednaffe FAQ!
