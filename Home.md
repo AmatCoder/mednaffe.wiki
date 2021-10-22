@@ -22,6 +22,16 @@
 
 <br/>
 
+* **How to assign multiple physical inputs to the same emulated input?**
+
+    Just right-click on the widget and choose _'Add another input (OR)'_ item:
+
+    ***
+    ![mednaffe_multiple_input_2](https://user-images.githubusercontent.com/3890995/138389820-e1440b99-d953-4ea7-aeb3-7ab471a36fc7.png)
+    ***
+
+<br/>
+
 * **Some folders are inaccessible with Flatpak version**
 
     Applications that are run with Flatpak have [limited access to the host environment](https://docs.flatpak.org/en/latest/sandbox-permissions.html).
