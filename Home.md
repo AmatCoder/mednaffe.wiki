@@ -2,6 +2,12 @@
 
 <br/>
 
+* **How to remove a folder?**
+
+    _Edit->Manage Folders->Delete_
+
+<br/>
+
 * **How to setup screenshots in games list?**
 
     _Edit->Manage Folders->Setup_
@@ -9,6 +15,17 @@
     Here you can set the paths to screenshots directories.
 
     Images must be png files and they must have the same name as the game selected.
+
+<br/>
+
+* **How to show only _.cue/.zip/.xxx_ files in list?**
+
+    You can set filters per folder to show only files with those extensions:
+
+    _Edit -> Manage Folders -> Setup -> Space-separated filter_
+    ***
+    ![mednaffe_filter2](https://user-images.githubusercontent.com/3890995/141135360-35037d65-edad-4259-8577-4b85a72b7808.png)
+    ***
 
 <br/>
 
